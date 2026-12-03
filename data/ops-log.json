@@ -1,5 +1,12 @@
 [
  {
+  "kind": "sitecheck",
+  "status": "bad",
+  "text": "점검기 자체 오류 — latest.json 없음",
+  "at": "2026-12-04 05:56 KST",
+  "link": "https://github.com/kimbomi0603/bomi-ops/actions/runs/47194177598"
+ },
+ {
   "kind": "morning",
   "status": "ok",
   "text": "아침 자동화 브리핑폴백=success 심층=success 팟캐스트=success",
