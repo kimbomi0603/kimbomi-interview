@@ -1,5 +1,12 @@
 [
  {
+  "kind": "morning",
+  "status": "ok",
+  "text": "아침 자동화 브리핑폴백=success 심층=success 팟캐스트=success",
+  "at": "2026-12-05 13:35 KST",
+  "link": "https://github.com/kimbomi0603/bomi-ops/actions/runs/47479243768"
+ },
+ {
   "kind": "sitecheck",
   "status": "warn",
   "text": "10개 사이트 · 문제 7건 — 김보미.com (대한민국 재정 365)(1), 김보미365.com (강진군 군민재정)(1), jibang-db (강진365 보조 도메인)(1), 법무 통합 관리 포털(1), 2022가단7014 강제집행 대응 마스터(1), 봄콜 (웹앱 · Vercel)(1), 봄콜 봇 서버 (Render)(1)",
